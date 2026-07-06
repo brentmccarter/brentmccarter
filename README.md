@@ -1,4 +1,5 @@
 ## Hey! I'm Brent!
+I'm currently working on data science and math for machine learning.
 <!--
 **brentmccarter/brentmccarter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
